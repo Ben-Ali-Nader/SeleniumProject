@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-09-15T13:00:55 CEST" name="Surefire suite" finished-at="2024-09-15T13:01:06 CEST" duration-ms="10107">
+    <groups>
+    </groups>
+    <test started-at="2024-09-15T13:00:55 CEST" name="Surefire test" finished-at="2024-09-15T13:01:06 CEST" duration-ms="10107">
+      <class name="seleniumProjectTest.TestNgDemo">
+        <test-method is-config="true" signature="setUpTest()[pri:0, instance:seleniumProjectTest.TestNgDemo@5b03b9fe]" started-at="2024-09-15T13:00:55 CEST" name="setUpTest" finished-at="2024-09-15T13:01:01 CEST" duration-ms="5175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method is-config="true" signature="googleAcces()[pri:0, instance:seleniumProjectTest.TestNgDemo@5b03b9fe]" started-at="2024-09-15T13:01:01 CEST" name="googleAcces" finished-at="2024-09-15T13:01:04 CEST" duration-ms="3072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- googleAcces -->
+        <test-method signature="googleTitle()[pri:1, instance:seleniumProjectTest.TestNgDemo@5b03b9fe]" started-at="2024-09-15T13:01:04 CEST" name="googleTitle" finished-at="2024-09-15T13:01:04 CEST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- googleTitle -->
+        <test-method is-config="true" signature="googleAcces()[pri:0, instance:seleniumProjectTest.TestNgDemo@5b03b9fe]" started-at="2024-09-15T13:01:04 CEST" name="googleAcces" finished-at="2024-09-15T13:01:05 CEST" duration-ms="709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- googleAcces -->
+        <test-method signature="gmailLink()[pri:2, instance:seleniumProjectTest.TestNgDemo@5b03b9fe]" started-at="2024-09-15T13:01:05 CEST" name="gmailLink" finished-at="2024-09-15T13:01:05 CEST" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- gmailLink -->
+        <test-method is-config="true" signature="googleAcces()[pri:0, instance:seleniumProjectTest.TestNgDemo@5b03b9fe]" started-at="2024-09-15T13:01:05 CEST" name="googleAcces" finished-at="2024-09-15T13:01:05 CEST" duration-ms="503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- googleAcces -->
+        <test-method signature="googleLogo()[pri:3, instance:seleniumProjectTest.TestNgDemo@5b03b9fe]" started-at="2024-09-15T13:01:05 CEST" name="googleLogo" finished-at="2024-09-15T13:01:05 CEST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- googleLogo -->
+        <test-method is-config="true" signature="msg()[pri:0, instance:seleniumProjectTest.TestNgDemo@5b03b9fe]" started-at="2024-09-15T13:01:05 CEST" name="msg" finished-at="2024-09-15T13:01:06 CEST" duration-ms="289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- msg -->
+      </class> <!-- seleniumProjectTest.TestNgDemo -->
+      <class name="seleniumProjectTest.TestNgBasic">
+        <test-method signature="test2()[pri:1, instance:seleniumProjectTest.TestNgBasic@25084a1e]" started-at="2024-09-15T13:01:01 CEST" name="test2" finished-at="2024-09-15T13:01:01 CEST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method signature="test3()[pri:2, instance:seleniumProjectTest.TestNgBasic@25084a1e]" started-at="2024-09-15T13:01:01 CEST" name="test3" finished-at="2024-09-15T13:01:01 CEST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test3 -->
+        <test-method signature="test()[pri:3, instance:seleniumProjectTest.TestNgBasic@25084a1e]" started-at="2024-09-15T13:01:01 CEST" name="test" finished-at="2024-09-15T13:01:01 CEST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- seleniumProjectTest.TestNgBasic -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

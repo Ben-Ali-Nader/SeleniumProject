@@ -1,0 +1,17 @@
+package Pack1;
+
+public class CompteBancaire {
+	
+	double solde;
+	
+	public void solde (double mantant) {
+		
+		if (mantant >0) {
+			solde += mantant;
+			
+		}
+	}
+	
+	return solde;
+	
+}

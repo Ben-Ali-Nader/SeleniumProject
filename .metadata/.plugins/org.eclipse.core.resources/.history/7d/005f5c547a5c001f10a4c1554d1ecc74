@@ -1,0 +1,21 @@
+package Pack1;
+
+public class Classe4 {
+
+	
+	class Animal {
+		
+		String nom ;
+		
+		void fairDuBruit() {
+			System.out.println("l'animal fait du bruit ");
+		}
+		
+		
+		
+	}
+	
+	
+	
+	
+}

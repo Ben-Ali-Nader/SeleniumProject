@@ -1,0 +1,22 @@
+package Pack1;
+
+public class Voiture {
+	
+	private String marque;
+	private int annee;
+	
+	public String getMarque() {
+		return marque;
+	}
+	public void setMarque(String marque) {
+		this.marque = marque;
+	}
+	public int getAnnee() {
+		return annee;
+	}
+	public void setAnnee(int annee) {
+		this.annee = annee;
+	}
+	
+
+}

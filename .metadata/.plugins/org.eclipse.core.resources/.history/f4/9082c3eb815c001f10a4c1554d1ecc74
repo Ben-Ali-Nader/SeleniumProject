@@ -1,0 +1,22 @@
+package Pack1;
+
+public class CompteBancaire {
+	
+	double solde;
+	
+	public void deposer (double mantant) {
+		
+		if (mantant >0) {
+			solde += mantant;
+			System.out.println(solde);
+		}
+	}
+	
+	public double solde() {
+		
+		return solde;
+	}
+	
+	
+	
+}

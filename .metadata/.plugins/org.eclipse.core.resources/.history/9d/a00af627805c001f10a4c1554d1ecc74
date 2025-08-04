@@ -1,0 +1,10 @@
+package Pack1;
+
+public class CompteBancaire {
+	double solde = 0;
+	double solde() {
+	
+		System.out.println("le solde est " + solde);
+	}
+	
+}

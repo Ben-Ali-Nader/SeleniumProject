@@ -1,0 +1,15 @@
+package Pack1;
+
+public class Voituresportif {
+	
+	public void TurboActiver extends Voiture(){
+		
+		System.out.println("le turbo est activé");
+	}
+
+	
+	
+	
+	
+	
+}

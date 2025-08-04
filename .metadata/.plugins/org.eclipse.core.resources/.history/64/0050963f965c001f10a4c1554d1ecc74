@@ -1,0 +1,13 @@
+package Pack1;
+
+public class EmployeTempsPlein extends Employe {
+	
+	private double prime;
+
+	public EmployeTempsPlein(String nom, double salaireBase , double prime) {
+		super(nom, salaireBase);
+		// TODO Auto-generated constructor stub
+	}
+	
+	
+}

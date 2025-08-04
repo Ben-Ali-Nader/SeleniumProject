@@ -1,0 +1,15 @@
+package Pack1;
+
+public class Classe4 {
+
+	
+	class Animal {
+	    String nom; // attribut
+	    
+	    void faireDuBruit() { // méthode
+	        System.out.println("L'animal fait du bruit");
+	    }
+	}
+	
+	
+}

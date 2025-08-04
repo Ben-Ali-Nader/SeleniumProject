@@ -1,0 +1,66 @@
+package Pack1;
+
+
+public class Pack1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+	//	Classe2 classe2 = new Classe2();
+		
+	//	double[] notes = {5,5};
+	//	classe2.MoyenDesNotes(notes);
+		
+		
+	//  Claase3 classe3 = new Claase3();
+    //  double[] notes = {10.0, 15.2 , 14.2 , 15,0 , 12.9 };
+    //  int analyseDesNotes = classe3.moyenneDesNotes(notes);
+     
+	//	Classe4 chat = new Classe4();
+	//	chat.nom = "Minou";
+	//	chat.age = 3;
+	//	chat.faireDuBruit();
+	
+		CompteBancaire x = new CompteBancaire();
+		double[] mantant = {12.2 , 15.4 , 124.1};
+		x.deposer(mantant);
+		
+	
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+	}
+
+}

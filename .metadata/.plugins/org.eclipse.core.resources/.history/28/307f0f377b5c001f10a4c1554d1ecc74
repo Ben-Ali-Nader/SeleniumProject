@@ -1,0 +1,22 @@
+package Pack1;
+
+public class Classe4 {
+
+	
+	class Animal {
+	    void faireDuBruit() {
+	        System.out.println("L'animal fait du bruit");
+	    }
+	}
+
+	class Chien extends Animal {
+	    // Redéfinition de la méthode
+	    void faireDuBruit() {
+	        System.out.println("Le chien aboie");
+	    }
+	}
+
+	
+	
+	
+}
